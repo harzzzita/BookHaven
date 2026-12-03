@@ -56,7 +56,7 @@ nav a:hover {
 }
 #home {
     text-align: center;
-    background-color: #f3ede4;
+    background-color: #f8eee0;
 }
 #home button {
     color: white;
@@ -120,7 +120,7 @@ nav a:hover {
     background-color: #d7a36b;
 }
 #books{
-    background-color: #f3ede4;
+    background-color: #ebd8bb;
 }
 #categories h2{
     text-align: center;
@@ -205,6 +205,7 @@ nav a:hover {
     margin: 15px;
 }
 footer{
+    color: whitesmoke;
     background-color: #69432e;
     text-align: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
